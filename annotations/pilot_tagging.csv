@@ -1,0 +1,279 @@
+item_id,source,stratum,raw_text,is_english,is_health,has_basilectal_features,notes
+1mg_3942e2ba,1mg,A,"kaam per time aata hai aap",no,no,yes,hindi words mixed in
+1mg_b13cdf85,1mg,A,"good app every medicine available on this",yes,yes,yes,missing article before medicine
+1mg_fef4085e,1mg,A,"home collection blood test charges very economical price",yes,yes,yes,non-standard grammar
+1mg_c9d23f0c,1mg,A,"It's the best platform for buying genuine medicines at a reasonable price.",yes,yes,no,standard english
+1mg_ecd75fc2,1mg,A,"Please Delivery timing better Karo other everything is good",no,yes,yes,hindi word karo mixed in
+1mg_acfade17,1mg,A,"i am Happy Patanjali Medicines available in Chennai via Home delivery",yes,yes,no,standard english
+netmeds_c5b4e0da,netmeds,A,"very good app for medacian",yes,yes,yes,spelling error medacian
+netmeds_066c5e07,netmeds,A,"yeh app se medicine na mangaye. meri medicine se worms nikle hai",no,yes,yes,mostly hindi
+netmeds_af7e4565,netmeds,A,"very worst service. They have delayed a week for emergency medicine for epileptic 7 year old kid",yes,yes,yes,very worst is basilectal
+pharmeasy_6e217896,pharmeasy,A,"best rates pr medicine mil jaati Hai but delivery problem aa ti hai",no,yes,yes,hindi mixed
+pharmeasy_25c1746b,pharmeasy,A,"kiren coustomer support was very supportive parson",yes,no,yes,parson instead of person
+pharmeasy_8204a43a,pharmeasy,A,"i need medicine I don't have sufficient money i paid All amount to the app only",yes,yes,yes,postposed only
+practo_188690cd,practo,A,"service fast but not get better result from doctor",yes,yes,yes,non-standard grammar
+practo_24aaf9b2,practo,A,"the consltuing doctor is very smart and diagnous all thing is very short period",yes,yes,yes,non-standard grammar
+practo_723b400d,practo,A,"Doctor feedback ke liye whatsapp message or call karke pagal kar dete hai",no,yes,yes,hindi mixed
+apollo_818b06e2,apollo,A,"very worse delivery fully damaged teard product come for delivery",yes,yes,yes,non-standard grammar
+apollo_2e9fdfd1,apollo,A,"very bad company i ordered my medicine but got the wrong medicine",yes,yes,yes,non-standard
+youtube_UgzZ1TxewE8Icf7,youtube,C,"Thank you Bhai is it good for neck pain",yes,yes,yes,bhai mixed in
+youtube_Ugz8XK3J8XOJKFfB,youtube,C,"Bhai had se zyada pet saf ho jata h problem ho jati h",no,yes,yes,mostly hindi
+youtube_UgyMIi5Ws9KvFAqW,youtube,C,"Definitely trying this today. Thank you.",yes,yes,no,standard english
+youtube_UgwKBR8Bz3ik7LPh,youtube,C,"Mera ghutne ka niche ka Hi Dard Kar Raha Hai",no,yes,yes,mostly hindi
+youtube_UgyQ2rEyix5Scc,youtube,C,"Thank you sir for your good advice sir mera chotisi doubt hai acidity hamesha ke liye khatam nahi hoga",no,yes,yes,hindi mixed
+mfine_e68b2cb0,mfine,C,"i am having wallet balance but not able to place order",yes,no,yes,non-standard grammar
+mfine_99e49944,mfine,C,"Recently I used MFine to book a sugar test for my mom",yes,yes,no,standard english
+medibuddy_ef91b7a9,medibuddy,C,"Overall very good experience on home collection facility for health test.",yes,yes,no,standard english
+healthifyme_3853a6d5,healthifyme,C,"A total disappointment. I took their mounjaro plan a couple of months back",yes,yes,no,standard english
+healthifyme_d2f180b3,healthifyme,C,"faisa wasool app",no,no,yes,hindi phrase
+vhealth_d2648edb,vhealth,C,"very bad service customer support is worst bahot bura experience hai",no,no,yes,hindi mixed
+vhealth_7bbf7324,vhealth,C,"No working properly they are fruad i have taken this for my mother",yes,yes,yes,non-standard grammar
+sharechat_lite_e4b03612,sharechat_lite,B,"theek se kaam nhi kar raha h or kisi se baat bhi nhi ho pati",no,no,yes,mostly hindi
+sharechat_lite_107ddf53,sharechat_lite,B,"this is very nice application and this application is sequare and very simple",yes,no,yes,sequare instead of square
+moj_71ec1b86,moj,B,"mujhe ye app bohot pasand aaya aur use karna bohot easy tha",no,no,yes,mostly hindi
+moj_2bea3007,moj,B,"free me bolkar subscription mangte h sab fraud h",no,no,yes,mostly hindimedibuddy_ae6ab24b-f48e-4e96-bdcd-51692afa4133,medibuddy,C,This is a chit fund app please don't download and use this app.,yes,no,yes,auto-tagged
+medibuddy_97c3bc69-ac9c-4574-98cb-0340f8c9b25d,medibuddy,C,Very helpful executive and on-time as well. Very cooperative.,yes,no,no,auto-tagged
+medibuddy_532dccf4-0b83-45eb-8f94-d5ff50ac8a2e,medibuddy,C,"great service , always on time , and cheaper than market",yes,no,no,auto-tagged
+medibuddy_42cd3309-7c85-495a-bb6e-fa76199a6ee0,medibuddy,C,Though the online consultation etc is handy specially for corporate employees but getting charged for just being referred to another doctor without co,yes,yes,no,auto-tagged
+medibuddy_7435c9c0-270b-4551-872c-d18ca7cc39e7,medibuddy,C,"worst customer service, not fit to be in the medical industry.",yes,yes,no,auto-tagged
+medibuddy_e5cb0bfe-625c-49bb-9910-7ee0ee841610,medibuddy,C,this app should have more other things in cashless options.,yes,no,no,auto-tagged
+medibuddy_3b943557-3f03-42b0-98df-ebf50e22d453,medibuddy,C,not get response. very bad experience.,yes,no,yes,auto-tagged
+medibuddy_e2154592-4261-4a00-a5be-c0cd55aa23f7,medibuddy,C,"Help get connected with the doc and their availability, even on weekends. And also have a smooth system for resolving doubts. The things I like most a",yes,yes,no,auto-tagged
+medibuddy_6edcd22b-6cc7-41e4-a87b-641b241c3c1d,medibuddy,C,The customer service experience was disappointing and requires significant improvement. I have already shared the details via email; kindly review the,yes,no,yes,auto-tagged
+medibuddy_c43faee3-c8bb-4323-ba2e-09014cca8e0a,medibuddy,C,A true waste of technology. Annoying app makes a lot of noise but nothing gets done. I booked a doctor and went to the hospital to find out the doctor,yes,yes,no,auto-tagged
+medibuddy_2eebd3c2-8ce6-436f-9e8f-8b46f9adf93a,medibuddy,C,useless 10 min doctor consultation if you initiate 10 min doctor you will not get doctor after ages also.,yes,yes,no,auto-tagged
+medibuddy_9a9c1393-3802-4343-9158-6e2b27ba3705,medibuddy,C,This App has very bad AI customer service. I am trying to say very simple thing that I have not received 1 item in my order. But it's very hard for Mi,yes,no,yes,auto-tagged
+medibuddy_1efd0163-3442-4762-a6ef-5721ad6797c7,medibuddy,C,"Pathetic app, most of the time wallet feature doesn't work I am seeing from past 2-3 years very bad company!!!",yes,no,yes,auto-tagged
+medibuddy_6a8ce416-d00c-497c-990f-252bf3f7b750,medibuddy,C,most medicines are out of stock since a month. seems like they dont want to deliver from company's money.,yes,yes,yes,auto-tagged
+medibuddy_ef91b7a9-c868-401a-a977-309c43f80534,medibuddy,C,Overall very good experience on home collection facility for health test.,yes,yes,no,auto-tagged
+medibuddy_053204ae-e056-431e-a872-eac37b9257bb,medibuddy,C,Good experience..,yes,no,no,auto-tagged
+medibuddy_3af0b512-4ee7-4437-8277-4f4984468a02,medibuddy,C,"App is not working for doctor consultation. even after having membership for consultation, it is asking for payment.",yes,yes,no,auto-tagged
+medibuddy_4e353cef-923f-41a1-9305-57a293bfb0f5,medibuddy,C,Excellent service,yes,no,no,auto-tagged
+medibuddy_335352f4-52d5-433e-b0c0-dc3a823b614d,medibuddy,C,"Very disappointing experience. Ordered prescribed medicines through a corporate account, but Medibuddy delayed the delivery for days without any meani",yes,yes,no,auto-tagged
+medibuddy_a5cbd9c5-67e1-47fd-951d-83689c3aefd3,medibuddy,C,"can't even find the nearest network hospitals based on my current location,",yes,yes,no,auto-tagged
+mfine_d67305e1-a27d-4539-9446-261d648c7cc4,mfine,C,"worst customer support, if we raise a ticket they will say we will call back within 2 hours but they will never call you back and always try to reject",yes,no,no,auto-tagged
+mfine_f506754c-f98b-4c42-a4fc-dad17ef28036,mfine,C,My consultation was unsuccessful due to doctor unavailability. I request a refund. they created a ticket but the option to see ticket status is not av,yes,yes,no,auto-tagged
+mfine_196cb63b-4017-4a92-b8f5-1babb2fbc875,mfine,C,Very disappointing experience with the corporate wallet. Most medicines are either unavailable or require additional payment. Many products and servic,yes,yes,no,auto-tagged
+mfine_e68b2cb0-29e2-4286-8336-c9000899f38e,mfine,C,i am having wallet balance but not able to place order,yes,no,no,auto-tagged
+mfine_2c4f0457-6add-4a7c-b3da-977c95c10dcb,mfine,C,Very good Service,yes,no,no,auto-tagged
+mfine_45a75c6a-5ea4-439a-94e7-0fad875a65b1,mfine,C,"This is a very disappointing app. Even ordering medicines is unnecessarily difficult. During the ordering process, the app fails to accept valid presc",yes,yes,no,auto-tagged
+mfine_1da90f5b-a30c-484e-babf-a4ad7833542c,mfine,C,Mfine Customer care and other services are very poor and Consultant and other charges is also high. I never recommend for Mfine. There is no option of,yes,yes,no,auto-tagged
+mfine_b52be014-7419-4437-aabd-e11edd25a4be,mfine,C,I have booked an appointment at 9.14 pm and the consultation time was given 9.25 PM. After initial enquiry by another doctor the doctor for whom I too,yes,yes,no,auto-tagged
+mfine_429af495-582c-4883-ac5a-bce1cc518b86,mfine,C,"Enrolled through corporate policy. Worst it is, the customer care is pathetic",yes,no,no,auto-tagged
+mfine_2f8f44f3-3135-4e46-b297-33c7038a43a3,mfine,C,Clean hygenic sample collection,yes,no,no,auto-tagged
+mfine_204f775f-f0f7-4169-9fe4-1b259a43dace,mfine,C,"Pathetic experience with the app. Booked test on app, paid the amount and on reaching test center on time it was informed confirmation has not been sh",yes,yes,no,auto-tagged
+mfine_99e49944-b6d7-4513-bd74-ac752f2f176f,mfine,C,"Recently, I used MFine to book a sugar test for my mom, but the experience was frustrating. She needed both Fasting Blood Sugar (FBS) and a Postprandi",yes,yes,no,auto-tagged
+mfine_26c45fbb-6ffc-4209-a8ea-32d360db462b,mfine,C,"very bad experience, no customer support, my wallet amount disappear automatically and multiple times from last 4 weeks i tried to reach out to custom",yes,no,yes,auto-tagged
+mfine_eab736a7-f8bc-46ba-9aeb-167cddd0b4b7,mfine,C,worst experience I had 2k added to my wallet but was unable to book anything. i Order gets canceled automatically and after few day wallet shows 0 and,yes,yes,yes,auto-tagged
+mfine_2aaa9669-1f2e-46ab-b906-d17fac6e6897,mfine,C,wth dude. After the June's update i am unable to see any icon in the app. I am unable to use any benefits as corporate person.,yes,no,no,auto-tagged
+mfine_f2d436ee-4f4d-4f3b-880b-86190b6f68ce,mfine,C,Everyone needs this facility. It is awesome 😎,yes,no,no,auto-tagged
+mfine_d3a2e2b9-84a5-4a21-ac44-9050c2d91aab,mfine,C,disgusting customer care. app doesn't show if test is booked. I called lab and they didn't have any booking. I called lab and Lab informed that doctor,yes,yes,no,auto-tagged
+mfine_4ee63cdd-f212-46f1-a604-1bb114970a6e,mfine,C,I was not able to book a Lab test from my corporate wallet. useless app,yes,yes,no,auto-tagged
+mfine_97c3c366-17e4-43fb-8eff-4e63f0110986,mfine,C,can't add dob only.,yes,no,yes,auto-tagged
+mfine_bb7d9dd8-9746-464e-b91a-ac667fdd1b36,mfine,C,Never book any test from this app as you'll never get reports on time. They'll please you only till you book any test and assure you of timely deliver,yes,yes,yes,auto-tagged
+healthifyme_680d2dc9-64c2-49a9-83e4-e0b7c8d432ab,healthifyme,C,task & leaderboard is not free anymore. I've lost interest in inputting my daily meals,yes,no,no,auto-tagged
+healthifyme_2e68cb5f-8536-4968-a4f1-8c51cc695adf,healthifyme,C,very useful app.. Please add scan a barcode option in this app.then it will become very effective app,yes,no,yes,auto-tagged
+healthifyme_74d021c5-1490-4c87-884d-23e2cdc4ed9b,healthifyme,C,"With 1.5 months of paid services remaining, i had to delete this app with so much disappointment. This app works like we are paying them to make us wo",yes,yes,no,auto-tagged
+healthifyme_3853a6d5-61f6-49fb-acba-429c7d1ea4d3,healthifyme,C,A total disappointment. I took their mounjaro plan a couple of months back. i was informed that i need to strictly adhere to the same day same time ta,yes,yes,no,auto-tagged
+healthifyme_3c027746-d22f-460d-bafd-d4bf1b8052ce,healthifyme,C,The app is not loading properly even after upgrading.,yes,no,no,auto-tagged
+healthifyme_5f3d9278-10d1-4be0-bed8-4ad3289ae142,healthifyme,C,I am a paying Smart Plan subscriber. The coaching call popup appears on every app launch and disrupts the user experience. Is there a way to disable p,yes,no,no,auto-tagged
+healthifyme_cd40cc40-398f-4cfc-b000-e0c1da873d96,healthifyme,C,"Very disappointing experience with HealthifyMe. Several app features don't work as expected, making tracking and recommendations unreliable. The bigge",yes,yes,no,auto-tagged
+healthifyme_fc476b8b-81f7-4659-b083-c46400dfca27,healthifyme,C,App keeps crashing on opening. Does not work and keeps on lagging.,yes,no,no,auto-tagged
+healthifyme_c2b6fd0c-2c0b-4736-ab85-07fab48ceb57,healthifyme,C,I started using the app with free features that were offered. i was happy with that. i then purchased the ai version for two years with the weighing s,yes,no,no,auto-tagged
+healthifyme_173d138f-fd83-4c41-ad3a-b410c7d8d01a,healthifyme,C,1. The app is very slow 2. I don't see my old health reports/blood test reports 3. one pending blood test disappeared when I resumed the plan after a ,yes,yes,no,auto-tagged
+healthifyme_b1b19a2a-bc36-4c6e-a90f-1a3bbb3522b6,healthifyme,C,"Rude customer service, I needed to upgrade the plan which I signed up 5 min ago as i selected the wrong plan, the agent said it can only happen over W",yes,no,yes,auto-tagged
+healthifyme_4410e601-466e-4284-b5fd-8a348dde1588,healthifyme,C,"These people are thieves, they tool from me all the money for subscription while also stating the cancelling and refund policy. now when i want to can",yes,no,yes,auto-tagged
+healthifyme_99b0d05a-3b83-4a06-ba8d-6009a7e54d87,healthifyme,C,"app takes 30 minutes to open, also hard to upload pictures sometimes",yes,no,no,auto-tagged
+healthifyme_9cb8a97b-f3f5-49b1-a799-851094078c53,healthifyme,C,completely paid experience now. used to be good for calorie counting. used to be free,yes,no,no,auto-tagged
+healthifyme_24b3b4ec-b935-4ebe-8ed5-efde7c9989c7,healthifyme,C,"Very disappointing experience. I regret enrolling in this program and hope my review helps others make an informed decision.Before making the payment,",yes,yes,yes,auto-tagged
+healthifyme_898e3797-f3f1-4cc5-b0a5-c780c2542243,healthifyme,C,"despite paying the + version for the whole year, the app isn't able to analyze the meal and keeps malfunctioning or loading throughout! what's the use",yes,no,no,auto-tagged
+healthifyme_af22e624-76b0-4df4-84d8-91305e357c97,healthifyme,C,i dint know why setting a daily calroie budget should be behind a paywall. it would be easier to use if i set goals myself. even if i ask the chatbot ,yes,no,no,auto-tagged
+healthifyme_8e2d264e-3ef9-49dd-bb04-a739b682ae44,healthifyme,C,I got Subscription mainly to have one place where i can track my food and have a breakdown of macros. and healthifyme is terrible at it. it overestima,yes,yes,no,auto-tagged
+healthifyme_26958499-4ec4-43d3-9bc6-316a1ee97115,healthifyme,C,"the app is amazing, also the AI is accurate and informative. everything about the app felt 10/10 till I found out that there isn't any fat loss plans ",yes,no,yes,auto-tagged
+healthifyme_ebf5c7e6-a0f7-4e14-8b05-9d501cc0529d,healthifyme,C,"The app is good, earlier they had many studio classes specially in the evening hour- like 7,7:30,8 pm around for strength and weight training, like Ta",yes,yes,yes,auto-tagged
+vhealth_1303fad4-c97f-48de-9972-9d0b3b58d680,vhealth,C,very poor app. The app does not work for any booking. every time calling customer service. very frustrating experience,yes,no,no,auto-tagged
+vhealth_ae786187-b2f5-46a1-a6de-edc611ea2bcd,vhealth,C,Latency in the application. I can't see my prescription in the app from the doctor.,yes,yes,no,auto-tagged
+vhealth_09e983e8-e921-49d6-a716-39e1c0ecdf9e,vhealth,C,Paid for the vHealth Sanjeevani package and haven’t been able to book a single appointment for months. The app shows zero slots and still displays Jan,yes,yes,no,auto-tagged
+vhealth_7bbf7324-21dd-4d88-83f8-f61ef5ae85a9,vhealth,C,"No working properly they are fruad, i have taken this for my mother. i try to book medicines and lab test. logins are not taking. when ever i login it",yes,yes,yes,auto-tagged
+vhealth_d2648edb-8458-42dd-bb4f-349c6a241916,vhealth,C,very bad service customer support is worst bahot bura experience hai bekar company hai koi bhi inse policy na le bahot hi bekar hai inki service,no,no,yes,auto-tagged
+vhealth_11806469-4ede-4f50-a03e-ce13a70efd56,vhealth,C,"Based on my experience, MediBuddy has proven to be highly unreliable and offers substandard service. I was issued a MediBuddy insurance policy through",yes,yes,no,auto-tagged
+vhealth_31b85667-6de8-4611-8b2d-ba7f2038f13e,vhealth,C,Bahut hi poor service. App koi proper solution nahi de raha hai. Name add/update/remove ka response bilkul slow hai. Phone support bhi extremely slow ,no,no,yes,auto-tagged
+vhealth_e70ff327-3d01-4c94-b182-083294c65725,vhealth,C,very good service,yes,no,no,auto-tagged
+vhealth_312db4c5-dd1b-4d9f-b0c6-b7701be9c67a,vhealth,C,a very slow and buggy app,yes,no,no,auto-tagged
+vhealth_a602c936-3cc4-49b7-9f1b-ffd35dc67bfc,vhealth,C,Logs you out every time. Further daily too many automated spam calls from medibuddy,yes,no,no,auto-tagged
+vhealth_c5fbf3ee-90db-4fe3-a9cf-7d57f99401aa,vhealth,C,"This company is a total garbage. I have vhealth membership plan already and while booking appointment, it says you don't have a plan.",yes,yes,no,auto-tagged
+vhealth_fde5de7a-7533-439b-938e-f64ff5965559,vhealth,C,The Services provided by medibuddy very ease and convenient. and I was assisted by Vaibhavi. Thank you for the Services,yes,no,no,auto-tagged
+vhealth_71c2519d-c8af-49c3-9a4a-9cb324b02814,vhealth,C,slot is not avail,yes,no,no,auto-tagged
+vhealth_51800725-bfda-4d61-a29e-9df5964cbaf4,vhealth,C,"MediBuddy is quite a catch, from setting up an appointment to confirmation of your visits to labs and clinics MediBuddy does it all. I'm satisfied wit",yes,yes,no,auto-tagged
+vhealth_683f1f44-498f-4917-9e06-27ba6461a3aa,vhealth,C,good service but reports not able to view in vhealth app still,yes,yes,no,auto-tagged
+vhealth_251083e3-0305-477d-b0f1-43e7e2b81461,vhealth,C,good service,yes,no,no,auto-tagged
+vhealth_76c9476d-d35a-4153-9078-331fcf7b9955,vhealth,C,app is not opening for last few days,yes,no,no,auto-tagged
+vhealth_d5f1a43c-47df-4a9a-a471-6701c25b6dcb,vhealth,C,app not opening.,yes,no,no,auto-tagged
+vhealth_11d396d5-b8d4-48c2-a4fe-7c1783306b21,vhealth,C,"great customer support, professional executives",yes,no,no,auto-tagged
+vhealth_4fced479-7d2b-4a12-9c9f-1ba145941d32,vhealth,C,good useful app,yes,no,no,auto-tagged
+sharechat_lite_625636b5-dfd7-490a-a2e7-800d0a7626ab,sharechat_lite,B,Sharechat chalu,yes,no,no,auto-tagged
+sharechat_lite_dc24a9ed-5f0b-4d2d-899f-bd037070e1c7,sharechat_lite,B,login is not working after entered OTP showing invalid............,yes,no,no,auto-tagged
+sharechat_lite_72ae8c56-faab-4c43-99de-415be48fcc01,sharechat_lite,B,my account banned,yes,no,no,auto-tagged
+sharechat_lite_233a3a87-8f97-4ba9-9d04-4c8bc7a7a486,sharechat_lite,B,beautiful app,yes,no,no,auto-tagged
+sharechat_lite_b1bab95e-a4c3-4972-9c5b-d01b9cb6aae7,sharechat_lite,B,very bad app device banned problem,yes,no,yes,auto-tagged
+sharechat_lite_e6fd2198-3df2-4159-a5d1-000f24d18f52,sharechat_lite,B,It is very useful 👍 👌 😀 to me,yes,no,no,auto-tagged
+sharechat_lite_456f9cbd-b672-4652-8945-f5f91184837c,sharechat_lite,B,सबसे बेकार है,yes,no,no,auto-tagged
+sharechat_lite_434b7271-8378-4a98-9546-eb10caaeb422,sharechat_lite,B,Excellent performances,yes,no,no,auto-tagged
+sharechat_lite_26771d6b-4ebe-4512-95b4-54125f826823,sharechat_lite,B,naice verification application,yes,no,no,auto-tagged
+sharechat_lite_fe6a339f-93ec-42c7-a588-0a48c53fb6ab,sharechat_lite,B,is starting very bad,yes,no,yes,auto-tagged
+sharechat_lite_fc24ac49-77d1-44a7-bfe2-9e5304d8dc9f,sharechat_lite,B,Share chat Best enjoy video,yes,no,no,auto-tagged
+sharechat_lite_5d6c5c0c-c68d-4750-b638-0f75591266e9,sharechat_lite,B,bad 😔😔😔 for me 🤪🤪,yes,no,no,auto-tagged
+sharechat_lite_b3f61038-4383-480a-b4c0-f8e4d6a68f7e,sharechat_lite,B,i love share chat with Neki inshallah zaroor ameen 🤲🇮🇳🌟🕌🌟🕋,yes,no,yes,auto-tagged
+sharechat_lite_e4b03612-b313-4b4b-8780-a15947b88580,sharechat_lite,B,theek se kaam nhi kar raha h or kisi se baat bhi nhi ho pati chat ka option hata diya h,no,no,yes,auto-tagged
+sharechat_lite_0d0de5bc-0473-41a2-9312-c512c780bae2,sharechat_lite,B,otp not susscfully,yes,no,no,auto-tagged
+sharechat_lite_1124109b-30de-4927-8c7d-3b273b51e146,sharechat_lite,B,"worst,language settings not changed,only Hindi 😡😡😡😡",yes,no,yes,auto-tagged
+sharechat_lite_e976f03c-7a52-4105-b692-2fca30bcdfeb,sharechat_lite,B,this app is very useful and best,yes,no,no,auto-tagged
+sharechat_lite_154d93cd-59f4-4d22-9aff-9831dfe6a136,sharechat_lite,B,Shame on you for showing vulgar ads 🤬🤬🤬,yes,no,no,auto-tagged
+sharechat_lite_107ddf53-cfa2-4279-b23c-05b5643e2000,sharechat_lite,B,this is very nice application and this application is sequare and very simple download and login this application and very types of language and the l,no,no,yes,auto-tagged
+sharechat_lite_a23a4ad7-2690-48c6-a276-8d21d4e8e650,sharechat_lite,B,app is not working properly,yes,no,no,auto-tagged
+moj_145d1214-abcf-4204-98e2-55d21a30a3fe,moj,B,verry nice aap,yes,no,no,auto-tagged
+moj_2bea3007-8587-4a0f-8d1c-f32b4e35e1a2,moj,B,free me bolkar subscription mangte h ..sab fraud h,yes,no,no,auto-tagged
+moj_bb81fc70-cb44-431e-8ead-2b1f921ed04e,moj,B,worst app ever,yes,no,no,auto-tagged
+moj_71ec1b86-753a-4cd6-a07f-90e7a663e101,moj,B,mujhe ye app bohot pasand aaya aur use karna bohot easy tha maine ye app se bohot reels dekhi*,no,no,yes,auto-tagged
+moj_3fc6ad32-f6fc-4dee-9db8-f02b74c0bd58,moj,B,nice app 👍🙂,yes,no,no,auto-tagged
+moj_9f02e797-8f19-4ea3-bc7e-36f10ae2e3ec,moj,B,Good entertainment app,yes,no,no,auto-tagged
+moj_44eab4a0-b2f2-4b5e-a9fb-ccda633b218e,moj,B,Great Telugu app,yes,no,no,auto-tagged
+moj_bdb6549d-c601-494f-99db-5fb847235b02,moj,B,Good desi app,yes,no,no,auto-tagged
+moj_2e7ca061-32e3-46f0-8466-66b856789927,moj,B,Love Moj videos,yes,no,no,auto-tagged
+moj_48bc4b93-dad6-4a8d-8a75-4dfc46b63533,moj,B,Best Moj app,yes,no,no,auto-tagged
+moj_27292a60-ef39-4a90-9c27-7c67e4c3b790,moj,B,Moj is the best,yes,no,no,auto-tagged
+moj_76654741-833f-42a0-bab4-77d11fb1294b,moj,B,Great drama app,yes,no,no,auto-tagged
+moj_5f83e4dd-b801-44b7-9fc1-33d7b190a67d,moj,B,Great dance app,yes,no,no,auto-tagged
+moj_f6f4e2d5-27bb-42a2-843b-c11b076d0a04,moj,B,Great Punjabi app,yes,no,no,auto-tagged
+moj_8d1e0dfc-7d2d-4530-884a-b7a70a36117f,moj,B,Perfect score,yes,no,no,auto-tagged
+moj_9cf37607-dc24-484f-af53-649e083934d9,moj,B,Good drama app,yes,no,no,auto-tagged
+moj_03830857-d8de-493b-8132-e1828f29676b,moj,B,Excellent app,yes,no,no,auto-tagged
+moj_e2cbce9d-a202-4458-8f59-af9f42a7504f,moj,B,Nice Moj app,yes,no,no,auto-tagged
+moj_fd08ceae-c46b-450e-bd78-f03034dadc33,moj,B,Nice Indian app,yes,no,no,auto-tagged
+moj_3b0e99b4-3d02-42d7-a57a-90c06674c8b6,moj,B,Really good app,yes,no,no,auto-tagged
+josh_22665aaf-9fee-4a3f-8bb7-14eaa6569e73,josh,B,As a spiritual person i totally love this..,yes,no,no,auto-tagged
+josh_f68302e7-9c81-481f-9f9c-02c8e0133473,josh,B,"A good app for all Christians, love it.",yes,no,no,auto-tagged
+josh_c8369a76-c4dc-48c6-9278-bd5faa7a5214,josh,B,"Very useful, especially in this digital era. Good work",yes,no,no,auto-tagged
+josh_892cbc80-1bfa-4979-93cc-b8d809599d5b,josh,B,very useful in a church community,yes,no,no,auto-tagged
+josh_a3b0cebb-5795-465d-bb60-e53a5ec282bd,josh,B,This is a very good platform for all churches hope they discover it soonest...loved it,yes,no,no,auto-tagged
+1mg_de192a37-fed8-4f62-9847-4b7a07f700ee,1mg,A,one of the most useless app medicines and necessary medical equipments are never delivered on time. They always reschedule the delivery of the necessa,yes,yes,no,auto-tagged
+1mg_71e2bcfc-5041-45df-b6a6-9116bd18214d,1mg,A,amazing app with quality medicines,yes,yes,no,auto-tagged
+1mg_3942e2ba-ecf5-475b-b78d-b39ad7b2821c,1mg,A,kaam per time aata hai aap,no,no,yes,auto-tagged
+1mg_b13cdf85-7d18-4b49-8eaa-2b24c8193122,1mg,A,good app every medicine available on this,yes,yes,no,auto-tagged
+1mg_a64768ba-33d2-4dea-8674-f2ef2da0f6ac,1mg,A,good service for accepting ☺️,yes,no,no,auto-tagged
+1mg_fef4085e-8abd-4494-9b04-eed5f86c9688,1mg,A,home collection blood test charges very economical price,yes,yes,no,auto-tagged
+1mg_c9d23f0c-a7ed-4cb3-adaf-5d7a485b3ad1,1mg,A,It's the best platform for buying genuine medicines at a reasonable price. I will give it a 5 star rating.,yes,yes,no,auto-tagged
+1mg_3bc1b124-3430-4f20-8dee-c6f89bee35b6,1mg,A,wow nice fast delivery,yes,yes,no,auto-tagged
+1mg_1ae2ff55-1b3e-4ab2-ab5c-3aa930f0f4de,1mg,A,best medicine experience,yes,yes,no,auto-tagged
+1mg_7f2961be-86f0-4e36-a0c2-a0177bc5c4fa,1mg,A,Awesome company,yes,no,no,auto-tagged
+1mg_e9c890a8-ba5f-4f05-92f8-35c5eda9e3ce,1mg,A,very nice application,yes,no,no,auto-tagged
+1mg_69f591c9-5b8f-4cc0-9258-b318eec84e74,1mg,A,very good app,yes,no,no,auto-tagged
+1mg_9c336b6a-7b75-4848-8795-6c228fcc32e0,1mg,A,needed medicine are available,yes,yes,no,auto-tagged
+1mg_ecd75fc2-d4ae-4bc0-81d0-8c1b11c6eb7b,1mg,A,Please Delivery timing better Karo other everything is good,yes,yes,yes,auto-tagged
+1mg_e9a7d700-1091-413c-8c55-e317be53ac46,1mg,A,Good product and very good prices,yes,no,no,auto-tagged
+1mg_99b5ded7-970f-4577-b7e3-3b68b46be6cc,1mg,A,best app for medicine thank you TATA,yes,yes,no,auto-tagged
+1mg_562a5ab6-77b9-46d5-9856-cb2e44d192fb,1mg,A,fast service,yes,no,no,auto-tagged
+1mg_3123008d-542e-4cd4-be91-f4fbdc3539c4,1mg,A,more delivery charges,yes,yes,no,auto-tagged
+1mg_c80421e8-a368-4a9b-90f7-83e8d2600464,1mg,A,worst costumer support now i'm switching to amazon pjarmacy,yes,no,no,auto-tagged
+1mg_acfade17-bc1e-425f-9619-501a90a1c4ae,1mg,A,i am Happy Patanjali Medicines available in Chennai via Home delivery that too same day but some medicines are still unavailable. please make all the ,yes,yes,yes,auto-tagged
+pharmeasy_5209729a-5253-4945-b50a-37eb14e043bf,pharmeasy,A,Best and recommended to all,yes,no,no,auto-tagged
+pharmeasy_8b191e8d-ff0b-4ec4-ba2b-059fc8043a21,pharmeasy,A,"WORST APP. WORST SERVICE. PLEASE DON'T BUY ANYTHING FROM THIS APP. THEY WILL NEVER DELIVER THE ORDER AND PLAY WITH OUR LIFE. CHEATERS, LOOTERS. PharmE",yes,yes,yes,auto-tagged
+pharmeasy_6e217896-d8cc-4ad7-a24a-8cf2d22ec1e2,pharmeasy,A,best rates pr medicine mil jaati Hai but delivery problem aa ti hai,yes,yes,yes,auto-tagged
+pharmeasy_f5a0d2ce-ff2f-44bf-90d5-76c91708c85d,pharmeasy,A,"Worst aap. Not delivered timely. if you have ordered urgent medicine you will die when your order came. Don't order urgent medicine, it will take 2/3 ",yes,yes,no,auto-tagged
+pharmeasy_9ff8c4f9-be5b-4e2a-b100-9e7597d526d6,pharmeasy,A,duplicate product send karte hai ye log apne aap dusara product bhej dete hai please discount ke chakkar me koi bhi product buy mat karo baar baar cal,no,no,yes,auto-tagged
+pharmeasy_822e67c5-984e-4793-bbcf-14035ca9d928,pharmeasy,A,very very worst service I ordered medicine delivery date showing 15-17 th like that but not delivered scheduled date will extended next day next week ,yes,yes,yes,auto-tagged
+pharmeasy_aa00b7cd-3ea2-4906-9af5-ad8fa6864563,pharmeasy,A,"FRAUD APP! TOTAL SCAM AND HARASSMENT! Never install this app if you don't want to lose your hard-earned money. I returned a product on June 11th, and ",yes,no,no,auto-tagged
+pharmeasy_8204a43a-cb2c-4d74-9338-9ed9a5ca59bd,pharmeasy,A,if facing a refund issues still it 24h and I am still waiting for my money i need medicine I don't have sufficient money i paid All amount to the app ,yes,yes,yes,auto-tagged
+pharmeasy_5c57e766-12e9-445d-9da3-82bc77be7096,pharmeasy,A,no free delivery and too much price,yes,yes,no,auto-tagged
+pharmeasy_a3764395-6ccc-4db9-af4e-5bbbef122b0d,pharmeasy,A,kiran is fantastic backend supporter he just did the best service,yes,no,no,auto-tagged
+pharmeasy_d41154f0-7f69-4bf9-a8db-0c9813c8a7e8,pharmeasy,A,"PATHETIC i wish i could rate them 0 star. they take orders, keep you waiting for days, and then cancel the order without any intimation. It has happen",yes,yes,no,auto-tagged
+pharmeasy_25c1746b-6f1f-4023-bcaa-ffd0454c973b,pharmeasy,A,kiren coustomer support was very supportive parson,yes,no,no,auto-tagged
+pharmeasy_d4e0a898-0185-4bbd-9452-c8adbe53333f,pharmeasy,A,Customer support team resolved my issue,yes,no,no,auto-tagged
+pharmeasy_b905e1c8-6339-41d3-b562-5f9058bf0caf,pharmeasy,A,third class app i m ordering last one week always pending why u make this app time wasted,yes,no,no,auto-tagged
+pharmeasy_70d1894b-e134-424a-93ed-d878dbf7bb71,pharmeasy,A,Terrible experience and I have switched to a different app for medicine delivery. Order did not get dispatched even after 4 days and i had a traumatic,yes,yes,no,auto-tagged
+pharmeasy_8b38906d-2061-4ec6-af6d-0eb9ec56c390,pharmeasy,A,"Very bad service, recently I had taken comprehensive full body checkup for my mother whose age is 45 years old. The person who came to collect sample ",yes,yes,yes,auto-tagged
+pharmeasy_91f0d16c-6131-4326-9672-8b005e94ba76,pharmeasy,A,very slow delivery minimum 8 days another medicine app delivery in minimum 4 days delivered,yes,yes,no,auto-tagged
+pharmeasy_73befcf6-05d8-45e3-a9fb-434777957d4a,pharmeasy,A,good services and keep it up 👍,yes,no,no,auto-tagged
+pharmeasy_640726a0-cb22-409d-a2ef-da368eb198e9,pharmeasy,A,Worst app delay delivery also can't cancel order i am disappointed 😔 Don't buy from this app,yes,yes,no,auto-tagged
+pharmeasy_3c5fffbd-b9ed-46c9-b5e6-80fa5a96b3a5,pharmeasy,A,genuine medicine on time delivery,yes,yes,no,auto-tagged
+practo_f4790d1a-4dcf-4172-800f-8ff853cbae72,practo,A,Bad experience with app and Consulting Dr.,yes,yes,no,auto-tagged
+practo_d8e9243d-e8e6-4a23-9a16-2fdf623e6e7d,practo,A,Worst app...I book appointment for doc ..Doc is out of station since one month but this app gives appointment to the doc...I travelled 80kms nd after ,yes,yes,yes,auto-tagged
+practo_1118d19b-75c9-494c-b391-c4727ea8faef,practo,A,you cannot chat with the healthcare professional. the chat keeps loading. this has been there for 2+ months and practo still did not fix it.,yes,yes,no,auto-tagged
+practo_188690cd-6bee-40a5-a937-ec798c618e0b,practo,A,service fast but not get better result from doctor,yes,yes,no,auto-tagged
+practo_aa730763-6e8c-4ea9-9c11-6833317672a4,practo,A,"Deceptive & Unfair! I bought Practo Plus annual membership for consistent access to a Rheumatologist. After one visit, my follow-ups were cancelled be",yes,yes,no,auto-tagged
+practo_3fe8ba65-1eec-48da-89a6-a9f16384a342,practo,A,no proper response,yes,no,no,auto-tagged
+practo_59a192ee-44ab-4a69-8887-e86527ab7cdb,practo,A,This experience felt like a waste of money. I paid for an online psychiatric consultation and received less than 5 minutes of interaction before being,yes,yes,no,auto-tagged
+practo_35f3451f-5a93-43b9-b442-adf51fb30063,practo,A,very easy to use app.quick response from doctors.proper diagnosis and observation by doctor via video call. you can say doctor at your door step,yes,yes,no,auto-tagged
+practo_24aaf9b2-fb04-4cf0-b8a4-42e31e08ee4e,practo,A,"the consltuing doctor is very smart and diagnous all thing is very short period,",yes,yes,no,auto-tagged
+practo_3cb2d52a-e0c7-4aee-aec8-d9148a9a8240,practo,A,no cash back,yes,no,no,auto-tagged
+practo_28c16d6f-ac7a-4b13-9654-fff79b237e5c,practo,A,"booked 4 appointments so far. All came with some issues or the other- incorrect map, wrong address, different Dr, no value for patient time, payment i",yes,yes,no,auto-tagged
+practo_2a8063e8-a308-4c0d-8302-e83ea12bdb77,practo,A,Technical response of the app needs more improvement,yes,no,no,auto-tagged
+practo_f296cf06-1477-44ed-882c-c09071ea2b23,practo,A,"practo is just a middle man that too without any responsibility. hopitals at will book, reschedule or cancel appointment . don't expect any support fr",yes,yes,no,auto-tagged
+practo_788ee152-92b0-4897-b8ba-de3d789d8ae9,practo,A,not at all professional even in presentation. They don't look like doctors.,yes,yes,no,auto-tagged
+practo_ca60218d-9288-4d93-9782-8c4bfb0eec35,practo,A,this app books appointments in the wrong hospital,yes,yes,no,auto-tagged
+practo_20a31058-ee80-465d-b651-7d8419fa98d3,practo,A,Dr rushed in a paid video call Not happy.,yes,no,no,auto-tagged
+practo_723b400d-2037-4450-a9b7-b13b78af042b,practo,A,"Doctor 's feedback ke liye whatsapp, message or call karke pagal kar dete hai. Inko ek baar nahi baar baar feedback chahiye. Direct private Dr se appo",no,yes,yes,auto-tagged
+practo_e0435ba5-5953-4b29-a009-134f51bc4185,practo,A,"'My appointment was already marked as paid in Practo. At the clinic, the QR check-in/payment process failed, so I had to pay the consultation fee agai",yes,yes,yes,auto-tagged
+practo_ec005d8b-890e-457e-9e2c-8b71a29e706b,practo,A,just how many calls do you do? how many feedback do you guys need? note that the person your calling is sick and you guys are calling a sick person 10,yes,no,no,auto-tagged
+practo_b70f92df-dfbc-4f3b-b0ea-e22947f320cd,practo,A,The Practo app will lead you to book appointments as if they have it in their control UNTIL suddenly the day before you get a call from the Dr's offic,yes,no,no,auto-tagged
+apollo_818b06e2-ddd6-4027-b6c8-764475e7bdb6,apollo,A,"very worse delivery, fully damaged & teard product come for delivery , also delayed 10 days , where city like coimbatore main area itself",yes,yes,yes,auto-tagged
+apollo_780f3b3e-c630-4041-805c-45ad0eb665af,apollo,A,third class service- doctor consultation scam,yes,yes,no,auto-tagged
+apollo_0ec7d466-da0c-40f7-87d3-10e622772b76,apollo,A,return process too complicated. wasted 5k,yes,no,no,auto-tagged
+apollo_3b21d6b7-224f-4e8f-ac32-7a30818ae6bd,apollo,A,Ordered medicines from Apollo. Delivered wrong medicines amongst the various items. had to lodge a compliant to get the issue sorted. got the refund p,yes,yes,no,auto-tagged
+apollo_11234062-4521-4daa-864c-c0460ce56384,apollo,A,"Best offers through Apollo Circle Membership, But delivery needs to be fast, One thing i didn't understand about online orders is even though so many ",yes,yes,no,auto-tagged
+apollo_ba3aab36-0bd7-43e9-acdf-e4b9b16d9e6d,apollo,A,good service,yes,no,no,auto-tagged
+apollo_32015393-b9f4-467f-8c71-d16802902b57,apollo,A,third class service,yes,no,no,auto-tagged
+apollo_fe1549be-ce43-4fcd-983f-21034b92b3b0,apollo,A,Worst app with zero customer service. Buy from a shop instead of this platform,yes,no,no,auto-tagged
+apollo_52d28c9f-f473-41d9-8327-ba8206149ef8,apollo,A,Horrible support and service,yes,no,no,auto-tagged
+apollo_83f4cfd3-3998-4322-90ac-89a518f0004b,apollo,A,"when we purchased some medicine, 10% of medicine cost will be collect in the card. however, I purchased the same thing from apollo, min 4-5 times, sti",yes,yes,no,auto-tagged
+apollo_2e9fdfd1-7200-4fd5-9e1c-762acdf4b6c8,apollo,A,very bad company i ordered my medicine but got the wrong medicine Also they need 7 days for my refund and not sending me the correct medicine. suppose,yes,yes,yes,auto-tagged
+apollo_7294f79b-2d9f-43b3-b0ec-8525a54ca14f,apollo,A,use full and fast delivery good app🌹,yes,yes,no,auto-tagged
+apollo_fe9fcdc5-81f1-423b-bdc4-d446fccff28d,apollo,A,when I was order medicine it was damaged that moment I called customer support service they ask us to wait for 24 hours after that they said 48 hours ,yes,yes,yes,auto-tagged
+apollo_517988d3-6eea-447c-956c-21cd17c70df2,apollo,A,बिल्कुल बकवास ऐप है जब चीज आउट ऑफ स्टॉक होती है तो प्राइस कम होता है और जब चीज स्टॉक में होती है लो प्राइस बढ़ जाता है,yes,no,no,auto-tagged
+apollo_f99d0bfa-8fc0-4e60-a007-993f723f0d7b,apollo,A,Excellent services same day delivery. All good. Thanks 😊,yes,yes,no,auto-tagged
+apollo_75c96cd6-3ce5-43be-bf2d-71b2b9056c52,apollo,A,unnecessarily expensive,yes,no,no,auto-tagged
+apollo_7857ac1a-9280-4ffe-bd61-1c380e94eb6c,apollo,A,very useful app,yes,no,no,auto-tagged
+apollo_1ecc7cb3-c5ce-4759-a681-b9fa5326d3c6,apollo,A,rate jo medical shop pr same yaha kya fayda,yes,yes,no,auto-tagged
+apollo_4e7011c8-9256-4663-8c37-eeaae191590e,apollo,A,medicine 💊 natural,yes,yes,no,auto-tagged
+apollo_b58efd7c-f05b-4645-b92a-19439de14456,apollo,A,this app us ao beautiful,yes,no,no,auto-tagged
+netmeds_3036407f-fc6b-45b8-a2b0-6c9cb7695a18,netmeds,A,Useless application.,yes,no,no,auto-tagged
+netmeds_a70d3cc2-b791-469b-a80f-78f6cd599f70,netmeds,A,I have worst experience with netmeds .They can't even exchange the product which is ordered by misunderstanding which is even not been open . And Even,yes,no,no,auto-tagged
+netmeds_aca516c9-13ac-4bfe-8f32-6a713ec1cb86,netmeds,A,Always facing server issue,yes,no,no,auto-tagged
+netmeds_0765b606-d731-4a56-8cf6-6f4e578fb6cd,netmeds,A,"Very bad service, in beginning they deliver correct products but after 2-3 orders they deliver wrong products with seal opened and they also removed t",yes,yes,yes,auto-tagged
+netmeds_c5b4e0da-c425-45a1-834d-43d8a44a13b1,netmeds,A,very good app for medacian,yes,no,no,auto-tagged
+netmeds_5c2d1b14-5867-4677-ab75-8c7004b1c984,netmeds,A,waste app cash on delivery option not available.,yes,yes,no,auto-tagged
+netmeds_dffeab46-8cd1-4283-8bf9-5b57b339c01f,netmeds,A,superb app for medicine,yes,yes,no,auto-tagged
+netmeds_b9cdce63-922c-4c0c-a22c-7fe152cc3d57,netmeds,A,sale damaged product. Didnt value its customer. just disgusting. even zero rating is better for this,yes,no,no,auto-tagged
+netmeds_eb99f424-5d60-4cae-8ef1-49ec0798c4b5,netmeds,A,"fast reliable , more discounts, easy 😀😀😀😀😀",yes,no,no,auto-tagged
+netmeds_6e94d2f9-4bf2-48ba-a254-ca12f6998c16,netmeds,A,good 💯 good,yes,no,no,auto-tagged
+netmeds_9158869a-8717-443d-af69-3b6db47d8068,netmeds,A,still giving less discount then other plateform,yes,no,no,auto-tagged
+netmeds_7f164547-00a3-4364-8916-2896810405f9,netmeds,A,Best service I have ever received,yes,no,no,auto-tagged
+netmeds_856daca1-1d02-4bd9-b68b-7d8b6c4c896f,netmeds,A,"PLEASE don't order EMERGENCY medicines on Netmeds. They are MISLEADING patients by promising quick 3-day delivery. Before placing my order, the delive",yes,yes,yes,auto-tagged
+netmeds_108d49d1-627f-4dd4-974f-d40a1334c932,netmeds,A,Quality medicine within time,yes,yes,no,auto-tagged
+netmeds_0a9ecb62-a400-4ebc-a820-8567277e6fd5,netmeds,A,"Worst service. It's been more than 30 days NETMEDs didn't refund my money, because of their fault between the delivery partner and the Netmeds, Custom",yes,yes,no,auto-tagged
+netmeds_412560f6-88e3-44b5-9de9-da673031f150,netmeds,A,I ordered few products from netmeds and also ordered Littles poly maxi feeding bottle. they have delivered an expired product. the bottle's mfg date i,yes,yes,no,auto-tagged
+netmeds_32464622-0772-4ba8-88d8-dded4c6705e8,netmeds,A,App is too slow. Ordering through app is a huge task as often the app freezes and forgets command. Updated the app still payment page takes too long t,yes,no,no,auto-tagged
+netmeds_e9a5b027-b13a-4264-a7e9-431e9213daf9,netmeds,A,nice lowest price,yes,no,no,auto-tagged
+netmeds_52775fdd-d11a-4e1b-bfd6-a910fd1ad5e5,netmeds,A,Good experience,yes,no,no,auto-tagged
+netmeds_066c5e07-5e75-49aa-9027-94975ef80f3f,netmeds,A,yeh app se medicine na mangaye. meri medicine se worms nikle hai. abhi tak complaint ka reply nahi aaya. contaminated medicine thi.,no,yes,yes,auto-tagged
+youtube_UgzaQTCmnEN7OQlOeCN4AaABAg,youtube,C,It works like magic,yes,no,no,auto-tagged
+youtube_UgzZ1TxewE8Icf7_huh4AaABAg,youtube,C,Thank you Bhai is it good for neck pain,yes,yes,yes,auto-tagged
+youtube_Ugz8XK3J8XOJKFfB-id4AaABAg,youtube,C,Bhai had se zyada pet saf ho jata h problem ho jati h bar bar jan padta h,no,no,yes,auto-tagged
+youtube_UgyMIi5Ws9KvFAqWgOJ4AaABAg,youtube,C,Definitely trying this today. Thank you.,yes,no,no,auto-tagged
+youtube_Ugxf0VcOythqqGTWlD14AaABAg,youtube,C,planet ayurveda joint aid plus capsules Excellent Ayurvedic supplement for joint care. Helped me a lot with knee discomfort.,yes,yes,no,auto-tagged
+youtube_UgwKBR8Bz3ik7LPhPYB4AaABAg,youtube,C,Mera ghutne ka niche ka Hi Dard Kar Raha Hai Sahi nahin Ho Raha Hai sar kya Karega,no,yes,yes,auto-tagged
+youtube_Ugw9QVyQ957zJBPiYld4AaABAg,youtube,C,Agar kuch nahi hua to,no,no,yes,auto-tagged
+youtube_UgzV53ALqUFk1vRQB4J4AaABAg,youtube,C,Planet Ayurveda Osteo Plan Capsules gave me relief from knee pain,yes,yes,no,auto-tagged
+youtube_UgzjFgUhIbskw3XChsx4AaABAg,youtube,C,"I’ve been using Planet Ayurveda Joint Aid Plus Capsules for a month, and my joint flexibility has improved a lot. Highly effective!",yes,yes,no,auto-tagged
+youtube_Ugy6hPeo-5cO3v_5ZQJ4AaABAg,youtube,C,May you please use English. Thank you,yes,no,yes,auto-tagged
+youtube_UgyRWx-oWdHHm4xuZ6V4AaABAg,youtube,C,Planet Ayurveda Joint Aid Plus supports overall bone and joint health.,yes,yes,no,auto-tagged
+youtube_UgzSpivqYxUAlVHoj_d4AaABAg,youtube,C,Kitne din lagte hai pain khatam hone mei,yes,yes,yes,auto-tagged
+youtube_UgxX2SCYDhId9cgRjNR4AaABAg,youtube,C,Thanks brother,yes,no,no,auto-tagged
+youtube_Ugz1Ta25hbVoRd5m9iV4AaABAg,youtube,C,Planet Ayurveda Mahashankh Vati se digestion strong hogi aur koi discomfort feel nhi hoga.,no,yes,no,auto-tagged
+youtube_UgxiCJJEsQ3yBH4ALot4AaABAg,youtube,C,Kidneystonetip,yes,yes,no,auto-tagged
+youtube_UgygY4MAgLJYMdJd3854AaABAg,youtube,C,Hart.blokge.tip,yes,no,no,auto-tagged
+youtube_Ugzpa-KTfAo70eEz12F4AaABAg,youtube,C,"Sach mein, Maine kabhi Socha nehi ke ap vlogs bhi Karti hai, mujhe bus aj hi apka ye channel dekha.just WOW 😲",no,no,no,auto-tagged
+youtube_UgyVRGRM8Y2rxBpOR-94AaABAg,youtube,C,Right wow kya baat  haiDasi nuskha❤❤❤🎉🎉🎉,yes,yes,no,auto-tagged
+youtube_Ugyb2bjgWsobHt9bMFJ4AaABAg,youtube,C,M soch rhi ye neeta ambani kha se aagyi😅😅😅,yes,no,no,auto-tagged
+youtube_UgxMUHUbB9xCkDGTsvp4AaABAg,youtube,C,"Apke Darshan ke baad to taqlif aise hi  gayab jaye.
+Waise maine pyar kiya ke gharelu nuskhe mein busy ho gayi thi kya..",no,no,no,auto-tagged
